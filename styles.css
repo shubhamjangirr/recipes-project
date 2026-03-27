@@ -1,0 +1,208 @@
+/* ================= ROOT THEME ================= */
+:root {
+  --primary: #09cd1a;
+  --secondary: #2a9d8f;
+  --dark: #264653;
+  --light: #e0fefb;
+  --text: #3a3a3a;
+}
+
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", system-ui;
+  background: linear-gradient(135deg, #e0fef4, #cdfaf5);
+  color: var(--text);
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background: linear-gradient(90deg, var(--dark), var(--secondary)) !important;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.25);
+}
+
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  color: #ffd166 !important;
+}
+
+/* ================= CAROUSEL ================= */
+#carouselExample {
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.carousel-item {
+  height: 600px;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* image proper fit */
+  object-position: center;
+}
+
+.carousel-caption {
+  background: rgba(38, 70, 83, 0.85) !important;
+  border-radius: 14px;
+}
+
+.carousel-caption h5 {
+  font-size: 2rem;
+  color: #ffd166;
+  font-weight: 800;
+}
+
+.carousel-caption p {
+  color: #fff;
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+  font-weight: 700;
+  border-radius: 10px;
+}
+
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-primary:hover {
+  background: #d65a3a;
+}
+
+.btn-outline-primary {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-outline-primary:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* ================= RECIPE CARDS ================= */
+.recipe-card {
+  border-radius: 18px;
+  border: none;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  transition: 0.4s;
+}
+
+.recipe-card:hover {
+  transform: translateY(-10px);
+}
+
+.recipe-card img {
+  height: 230px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-weight: 800;
+  color: var(--dark);
+}
+
+.recipe-card:hover .card-title {
+  color: var(--primary);
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.card-text span {
+  font-weight: 700;
+}
+
+/* ================= FAQ ================= */
+#faq h2 {
+  color: #0d4f4b;
+}
+
+.accordion-item {
+  border: none;
+  border-radius: 12px;
+}
+
+.accordion-button {
+  border-radius: 12px !important;
+  font-weight: 500;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #067165;
+  color: hsl(176, 100%, 94%);
+  box-shadow: none;
+}
+
+.accordion-body {
+  background-color: #ffffff;
+  border-radius: 0 0 12px 12px;
+  line-height: 1.6;
+}
+
+.accordion-button::after {
+  background-size: 1.2rem;
+}
+
+.accordion-item:hover {
+  transform: translateY(-2px);
+  transition: 0.3s ease;
+}
+
+.custom-footer {
+  background-color: #0d4f4b;
+  color: #ffffff;
+  padding: 40px 0 20px;
+}
+
+.custom-footer h5 {
+  font-weight: 600;
+}
+
+.custom-footer a:hover {
+  color: #00e6d0 !important;
+}
+
+.custom-footer .social-icons i {
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.custom-footer .social-icons i:hover {
+  transform: scale(1.2);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  #carouselExample .carousel-item {
+    height: 300px;
+  }
+}
+
+@media (max-width: 576px) {
+  #carouselExample .carousel-item {
+    height: 220px;
+  }
+}
